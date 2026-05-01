@@ -1,0 +1,17 @@
+#ifndef KAT_DATA_H
+#define KAT_DATA_H
+
+#include <stdint.h>
+
+static const uint8_t kat_msg[] = "KAT_TEST_MSG";
+static const size_t kat_msg_len = 12;
+
+static const uint8_t kat_sig[] = {
+    0x20, 0xae, 0xd2, 0x72, 0xe8, 0xd2, 0xa1, 0xc2, 0x7f, 0x5c, 0xef, 0x98, 0x7c, 0x9f
+};
+
+static const uint8_t kat_y_target[] = {
+    0x5b, 0x0d, 0x39, 0x29, 0x60, 0x7a
+};
+
+#endif // KAT_DATA_H
